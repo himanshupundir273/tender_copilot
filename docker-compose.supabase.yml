@@ -1,0 +1,25 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:14
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: example
+      POSTGRES_USER: supabase_admin
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      - "54321:5432"
+
+  supabase:
+    image: supabase/local-dev:latest
+    depends_on:
+      - db
+    ports:
+      - "54322:54322"
+    environment:
+      ANON_KEY: anon
+      SERVICE_ROLE_KEY: service_role
+
+volumes:
+  db-data:

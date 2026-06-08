@@ -1,0 +1,58 @@
+{
+  "id": "1780786282136",
+  "tender_id": "1780786282136",
+  "created_at": "2026-06-06T22:51:22.165Z",
+  "summary": "This analysis compares the tender to your company knowledge base and market signals. Required document categories: Company Profile, Financials, Certifications, Product Catalogs, Standard Bid Documents. Missing: Company Profile, Financials, Certifications, Product Catalogs, Standard Bid Documents.",
+  "eligibility": "Eligibility is limited by missing documentation in Company Profile, Financials, Certifications, Product Catalogs, Standard Bid Documents. Prioritize those categories before bid submission.",
+  "technicalAnalysis": "Technical analysis identifies potential technical gaps. Testing evidence should be added.",
+  "commercialAnalysis": "Commercial analysis uses the tender estimate N/A and available market pricing. Expected bid range: $0 to $0.",
+  "gapAnalysis": [
+    "Missing required document category: Company Profile",
+    "Missing required document category: Financials",
+    "Missing required document category: Certifications",
+    "Missing required document category: Product Catalogs",
+    "Missing required document category: Standard Bid Documents"
+  ],
+  "missingDocuments": [
+    "Company Profile",
+    "Financials",
+    "Certifications",
+    "Product Catalogs",
+    "Standard Bid Documents"
+  ],
+  "riskAnalysis": [
+    "Missing 5 key company document categories.",
+    "Deadline not provided.",
+    "Market pricing coverage is limited."
+  ],
+  "bidReadinessScore": 27.5,
+  "complianceMatrix": [
+    {
+      "requirement": "Company credentials and certifications",
+      "status": "Partial",
+      "notes": "Upload certifications and licenses."
+    },
+    {
+      "requirement": "Financial capability proof",
+      "status": "Partial",
+      "notes": "Financial records are missing."
+    },
+    {
+      "requirement": "Technical capability",
+      "status": "Pending",
+      "notes": "Consider uploading technical data sheets."
+    },
+    {
+      "requirement": "Railway standards compliance",
+      "status": "Pending",
+      "notes": "Add railway-specific compliance documents."
+    }
+  ],
+  "qualificationStatus": "Non-Compliant",
+  "expectedBidRange": {
+    "min": "$0",
+    "max": "$0",
+    "confidence": 50
+  },
+  "winProbability": 10
+}

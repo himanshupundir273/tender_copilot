@@ -1,0 +1,27 @@
+GeM Tender - ICT Equipment Supply
+=============================================
+
+Last Date for Submission: 15 October 2026
+
+Tender Details:
+Location: New Delhi
+Ministry: Department of Telecommunications
+
+Earnest Money Deposit (EMD): Rs. 2,50,000
+
+Financial Requirements:
+Average annual turnover of the bidder should be minimum INR 50,00,000 for the last three financial years.
+
+Experience Requirements:
+The bidder should have successfully completed at least 2 similar projects in the last 5 years involving supply and installation of networking equipment.
+
+Mandatory Certifications:
+- GST Registration Certificate (mandatory)
+- ISO 9001 Certification
+- Vendor registration with GeM portal
+
+Technical Specifications:
+The supply should include Network Switches conforming to IEEE 802.3 standards, routers with minimum throughput of 10 Gbps, and uninterruptible power supply with battery backup for minimum 2 hours.
+
+Scope of Work:
+Bidders shall supply, install, configure, test, and provide one year warranty for all equipment.

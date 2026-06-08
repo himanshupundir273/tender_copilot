@@ -1,0 +1,59 @@
+[
+  {
+    "id": "1780786948562.9922",
+    "tender_id": "1780786947849.1538",
+    "summary": "This analysis compares the tender to your company knowledge base and market signals. Required document categories: Company Profile, Financials, Certifications, Product Catalogs, Standard Bid Documents. Missing: Company Profile, Financials, Certifications, Product Catalogs, Standard Bid Documents.",
+    "eligibility": "Eligibility is limited by missing documentation in Company Profile, Financials, Certifications, Product Catalogs, Standard Bid Documents. Prioritize those categories before bid submission.",
+    "technical_analysis": "Technical analysis identifies potential technical gaps. Testing evidence should be added.",
+    "commercial_analysis": "Commercial analysis uses the tender estimate N/A and available market pricing. Expected bid range: $0 to $0.",
+    "gap_analysis": [
+      "Missing required document category: Company Profile",
+      "Missing required document category: Financials",
+      "Missing required document category: Certifications",
+      "Missing required document category: Product Catalogs",
+      "Missing required document category: Standard Bid Documents"
+    ],
+    "risk_analysis": [
+      "Missing 5 key company document categories.",
+      "Deadline not provided.",
+      "Market pricing coverage is limited."
+    ],
+    "missing_documents": [
+      "Company Profile",
+      "Financials",
+      "Certifications",
+      "Product Catalogs",
+      "Standard Bid Documents"
+    ],
+    "compliance_matrix": [
+      {
+        "requirement": "Company credentials and certifications",
+        "status": "Partial",
+        "notes": "Upload certifications and licenses."
+      },
+      {
+        "requirement": "Financial capability proof",
+        "status": "Partial",
+        "notes": "Financial records are missing."
+      },
+      {
+        "requirement": "Technical capability",
+        "status": "Pending",
+        "notes": "Consider uploading technical data sheets."
+      },
+      {
+        "requirement": "Railway standards compliance",
+        "status": "Pending",
+        "notes": "Add railway-specific compliance documents."
+      }
+    ],
+    "bid_readiness_score": 27.5,
+    "qualification_status": "Non-Compliant",
+    "expected_bid_range": {
+      "min": "$0",
+      "max": "$0",
+      "confidence": 50
+    },
+    "win_probability": 10
+  }
+]
